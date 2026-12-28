@@ -8,7 +8,7 @@ cask "zetflix" do
   homepage "https://github.com/pomo-mondreganto/zetflix-stremio"
 
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Zetflix.app"
 
