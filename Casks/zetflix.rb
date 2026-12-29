@@ -1,6 +1,6 @@
 cask "zetflix" do
-  version "1.1.2"
-  sha256 "4cb98fba5b71fd33e61bb28729d1de1cfa1925e9584749cb8644af79a8077c7d"
+  version "1.1.4"
+  sha256 "c95a67db3f84d6b1279434fc14c48ba880b44231fa10c8794491fecc3d8bec4c"
 
   url "https://github.com/pomo-mondreganto/zetflix-stremio/releases/download/v#{version}/Zetflix-#{version}.dmg"
   name "Zetflix"
@@ -8,7 +8,7 @@ cask "zetflix" do
   homepage "https://github.com/pomo-mondreganto/zetflix-stremio"
 
   auto_updates true
-  depends_on macos: :ventura
+  depends_on macos: :tahoe
 
   app "Zetflix.app"
 
