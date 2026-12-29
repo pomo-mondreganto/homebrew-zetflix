@@ -1,6 +1,6 @@
 cask "zetflix" do
-  version "1.1.4"
-  sha256 "c95a67db3f84d6b1279434fc14c48ba880b44231fa10c8794491fecc3d8bec4c"
+  version "1.1.5"
+  sha256 "53877d6a864dbad7d271aa38832029353f5d46c61fe69437c65bff218b186a53"
 
   url "https://github.com/pomo-mondreganto/zetflix-stremio/releases/download/v#{version}/Zetflix-#{version}.dmg"
   name "Zetflix"
